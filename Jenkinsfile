@@ -16,7 +16,7 @@ workloadPipeline(
 
     testCommand: 'npm test',
 
-    buildCommand: 'npm run build',
+    buildCommand: 'npm run build && npm run pwa:check',
 
     artifactPath: 'dist/**'
 
