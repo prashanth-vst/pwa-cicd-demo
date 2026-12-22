@@ -1,0 +1,14 @@
+{
+  "application": "ReleaseTrack",
+  "version": "1.0.0",
+  "releaseNumber": 1,
+  "environment": "Development",
+  "status": "Healthy",
+  "deploymentTime": "2026-12-22T12:00:00+05:30",
+  "releaseNotes": [
+    "Initial ReleaseTrack deployment.",
+    "PWA manifest and application icons configured.",
+    "Service worker enabled with automatic update support.",
+    "Production build successfully generated."
+  ]
+}
